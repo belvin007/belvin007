@@ -1,4 +1,10 @@
-### Hey there! I'm Belvin 👋
+<div align="center">
+  
+  [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://belvin007.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/belvin-benny-85378a2a8/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bennybelvin65@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/message/SMRKM66YKEX4O1)
+  
+  </div>
+  
+  ### Hey there! I'm Belvin 👋
 
 **MSIS Candidate · Central Michigan University (Class of 2027)**
 
