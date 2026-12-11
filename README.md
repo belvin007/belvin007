@@ -1,17 +1,24 @@
 <div align="center">
-  
-  [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://belvin007.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/belvin-benny-85378a2a8/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bennybelvin65@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/message/SMRKM66YKEX4O1)
-  
-  </div>
-  
-  ### Hey there! I'm Belvin 👋
 
-**MSIS Candidate · Central Michigan University (Class of 2027)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://belvinbenny.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/belvin-benny-85378a2a8/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benny1b@cmich.edu)
 
-I'm an Information Systems graduate student based in Mount Pleasant, MI (originally from Wayanad, Kerala, India), blending data analysis, systems design (SDLC, ERD/DFD), and cloud fundamentals with hands-on social media strategy and brand storytelling.
+</div>
 
-Currently a Student Assistant (Social Media & Web Content) with the CMU Honors Program and Social Media Manager for the Business Communication RSO. I build systems-analysis projects (ERDs, DFDs, use case models, relational data design), and I'm growing my toolkit in Celonis process mining, AWS, and advanced SQL. On the creative side, I design branded content in Canva, Adobe Express, and CapCut. I'm aiming for a career as a Digital Marketing Analyst / MarTech & Process Systems professional.
+### Hey there! I'm Belvin 👋
 
-More about me, my projects, and my experience: https://belvin007.github.io/
+**MSIS Candidate · Business Data Analytics + AI · Central Michigan University (April 2027)**
 
-**Tech & Tools:** SQL · Python · Java · C++ · AWS (EC2, IAM, S3) · Wix Studio · Celonis · Excel · ERD/DFD · Canva · Adobe Express · CapCut
+I'm an Information Systems graduate student in Mount Pleasant, MI, majoring in Business Data Analytics with an AI and Business focus. I work hands-on with Retrieval-Augmented Generation (RAG), agentic AI workflows and LLM evaluation, on top of a Computer Applications background, IT support experience, and AWS and Celonis certifications. I'm most interested in building and deploying AI-powered applications that solve real business problems.
+
+- 🤖 **Featured project:** [NeuroBridge Ed](https://github.com/belvin007/neurobridge-ed), a role-aware, RAG-grounded Dify workflow (Gemini) that turns school tasks into literal, step-by-step supports. I led the knowledge base system design.
+- 🔬 **Researching:** generative AI in digital strategizing, for a *Journal of Strategic Information Systems* special issue
+- 🎓 **Currently:** Graduate Assistant, BIS Department · Student Assistant, CMU Honors Program
+
+#### 🛠️ Tech & Tools
+
+- **AI & GenAI:** RAG · Prompt & Context Engineering · Embeddings · Agentic AI Workflows · Multi-Agent Systems · LLM Evaluation · AI Guardrails
+- **AI Tools:** Dify · Gemini · Claude · ChatGPT (Custom GPTs) · MCP · Firecrawl · v0
+- **Data & Code:** Python · SQL · R · Java · C++ · Tableau · Excel · Celonis
+- **Cloud & Delivery:** AWS (EC2, IAM, S3) · Docker · Node.js · GitHub · Vercel · SDLC · ERD/DFD
+
+More about my experience and projects: **[belvinbenny.vercel.app](https://belvinbenny.vercel.app/)**
